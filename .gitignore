@@ -1,0 +1,15 @@
+node_modules/
+*.log
+.env
+*.pyc
+__pycache__/
+.DS_Store
+.vscode/
+*.swp
+*.swo
+
+# Python virtual environment
+backend/accessmod_env/
+
+# Google Cloud credentials
+*.json
